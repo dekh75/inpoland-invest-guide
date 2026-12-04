@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Архив и проверка актуальности публикаций inpoland-invest.pl на 4 декабря 2026 года.">
+  <title>Архив inpoland-invest.pl — проверка публикаций</title>
+  <link rel="stylesheet" href="./styles.css"><script defer src="./app.js"></script>
+</head><body>
+  <header class="hero"><div class="hero-inner">
+    <p class="eyebrow">Архив публикаций · Польша · 2022–2025</p>
+    <h1>Инвестиции в Польше: архив и проверка</h1>
+    <p class="lead">29 найденных публикаций inpoland-invest.pl, пересказанных своими словами и проверенных по официальным источникам на 4 декабря 2026 года.</p>
+    <div class="hero-links"><a class="button button-light" href="./inpoland-invest-guide.pdf">Скачать книгу PDF</a><a class="button button-outline" href="./inpoland-invest-guide.md">Исходный Markdown</a></div>
+  </div></header>
+  <main class="page">
+    <section class="notice"><div class="notice-mark">!</div><div>
+      <h2>Что удалось восстановить</h2>
+      <p>Архивный sitemap содержит 28 адресов; ещё одна статья о портфеле найдена в отдельном архивном снимке 2025 года. Полный текст найден у 12 публикаций. Для остальных доступны только индексные фрагменты или заголовок, поэтому карточки показывают предел проверки.</p>
+      <p>На дату проверки главная страница исходного домена показывала постороннее казино-содержимое. Здесь используются архивные ссылки, чтобы не отправлять читателя на нынешнюю постороннюю страницу.</p>
+    </div></section>
+    <section class="stats" aria-label="Охват архива">
+      <div><strong id="stat-total">—</strong><span>публикаций</span></div><div><strong id="stat-full">—</strong><span>полных архивных текстов</span></div>
+      <div><strong id="stat-limited">—</strong><span>записей с ограниченным текстом</span></div><div><strong>04.12.2026</strong><span>дата проверки</span></div>
+    </section>
+    <section class="controls" aria-label="Поиск и фильтры">
+      <label class="search-label" for="search">Поиск по заголовкам и содержанию<input id="search" type="search" placeholder="Например: PIT-38, ETF, наследство" autocomplete="off"></label>
+      <label for="category">Тема<select id="category"><option value="">Все темы</option></select></label>
+      <label for="freshness">Актуальность<select id="freshness">
+        <option value="">Все статусы</option><option value="current">Основная идея актуальна</option>
+        <option value="partial">Частично актуально</option><option value="stale">Устарели цифры или процедуры</option><option value="unassessed">Недостаточно текста</option>
+      </select></label>
+      <label for="availability">Доступность текста<select id="availability">
+        <option value="">Любая</option><option value="full_archive">Полный текст в архиве</option>
+        <option value="index_excerpt">Только фрагменты индекса</option><option value="title_only">Только запись sitemap</option>
+      </select></label>
+    </section>
+    <div class="results-heading"><h2>Публикации</h2><p id="result-count" aria-live="polite"></p></div>
+    <section id="articles" class="article-grid" aria-live="polite"><p class="loading">Загружаю каталог…</p></section>
+    <section class="sources-section"><details><summary>Официальные источники проверки</summary>
+      <p class="sources-intro">Справки налоговой и ведомств, тексты законов, тарифы брокеров, документы фондов и результаты активно управляемых фондов.</p>
+      <ul id="reference-list" class="reference-list"></ul>
+    </details></section>
+  </main>
+  <footer class="footer"><p>Материал — архивный навигатор и справочное изложение, не персональная налоговая или инвестиционная рекомендация.</p>
+    <p><a href="./inpoland-invest-guide.pdf">Книга PDF</a> · <a href="./inpoland-invest-guide.md">Markdown</a></p></footer>
+</body></html>
