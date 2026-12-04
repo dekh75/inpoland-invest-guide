@@ -110,7 +110,7 @@ def build_markdown():
 
     lines += ["", "---", "", "## Сводный список источников", ""]
     lines.extend(f"- {markdown_link(ref['title'], ref['url'])}" for ref in DATA["references"])
-    lines += ["", "## Ограничения", "", DATA["catalog"]["basis"], "", DATA["catalog"]["liveDomainNote"], ""]
+    lines += ["", "## Ограничения", "", DATA["catalog"]["basis"], ""]
     return "\n".join(lines)
 
 
@@ -182,7 +182,7 @@ thead { display: table-header-group; }
 </article>""")
     all_refs = "".join(f"<li>{link_html(ref['title'],ref['url'])}</li>" for ref in DATA["references"])
     chunks.append(f"""<section class="all-sources"><h2>Сводный список источников</h2><p>Официальные налоговые справки и законы, брокерские тарифы, документы фондов и первоисточники книг.</p><ul class="sources">{all_refs}</ul>
-<h2>Ограничения каталога</h2><p>{html.escape(DATA['catalog']['basis'])}</p><p>{html.escape(DATA['catalog']['liveDomainNote'])}</p></section></body></html>""")
+<h2>Ограничения каталога</h2><p>{html.escape(DATA['catalog']['basis'])}</p></section></body></html>""")
     return "\n".join(chunks)
 
 
